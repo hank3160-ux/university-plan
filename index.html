@@ -2563,7 +2563,8 @@
         var parts = [];
         if (openRegs.length) {
           var names = openRegs.map(function (r) {
-            return '<a href="#' + r.id + '">' + r.name + "</a>";
+            var days = Math.floor(Math.max(0, r.end - now) / 86400000);
+            return '<a href="#' + r.id + '">' + r.name + "</a>(剩" + days + "天)";
           }).join("、");
           var soonest = openRegs[0];
           parts.push(

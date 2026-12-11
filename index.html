@@ -797,6 +797,194 @@
       overscroll-behavior: contain;
     }
 
+    /* 報名後戰情：獨立區塊，與各校卡片分開 */
+    .postreg {
+      margin: 0 0 1.15rem;
+      background:
+        linear-gradient(165deg, #fff8ef 0%, #fffcf7 42%, #f3efe6 100%);
+      border: 1px solid #c9b79a;
+      box-shadow: 0 12px 28px rgba(62, 42, 18, 0.1);
+      overflow: clip;
+      scroll-margin-top: 0.6rem;
+    }
+
+    .postreg-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.45rem 1rem;
+      padding: 1rem 1.2rem 0.85rem;
+      border-bottom: 1px solid #d8c8ae;
+      background:
+        linear-gradient(90deg, rgba(138, 67, 8, 0.1), transparent 55%),
+        linear-gradient(180deg, #f6ebda, #f3e8d4);
+    }
+
+    .postreg-head h2 {
+      margin: 0;
+      font-size: 1.28rem;
+      letter-spacing: 0.04em;
+    }
+
+    .postreg-head .sub {
+      margin: 0;
+      flex-basis: 100%;
+      color: var(--muted);
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+      font-size: 0.86rem;
+    }
+
+    .postreg-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.18rem 0.55rem;
+      border: 1px solid #c9954a;
+      background: #fff4e2;
+      color: #7a4a05;
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+    }
+
+    .postreg-body {
+      padding: 0.85rem 1.1rem 1.15rem;
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+    }
+
+    .postreg-body h3 {
+      margin: 0.85rem 0 0.45rem;
+      font-size: 0.95rem;
+      font-family: "Iowan Old Style", "Palatino Linotype", "Noto Serif TC", serif;
+      color: #5a3a12;
+    }
+
+    .postreg-body h3:first-child { margin-top: 0; }
+
+    .postreg-note {
+      margin: 0 0 0.75rem;
+      padding: 0.55rem 0.7rem;
+      border-left: 3px solid #c9954a;
+      background: rgba(255, 244, 226, 0.7);
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .postreg-table-wrap {
+      overflow-x: auto;
+      border: 1px solid #d8c8ae;
+      background: #fffcf7;
+      margin-bottom: 0.35rem;
+    }
+
+    .postreg-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 52rem;
+      font-size: 0.84rem;
+    }
+
+    .postreg-table th,
+    .postreg-table td {
+      padding: 0.45rem 0.55rem;
+      border-bottom: 1px solid #ebe3d6;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .postreg-table th {
+      background: #f3e8d4;
+      color: #5a3a12;
+      font-weight: 650;
+      white-space: nowrap;
+    }
+
+    .postreg-table tr:last-child td { border-bottom: 0; }
+
+    .postreg-table td.date {
+      white-space: nowrap;
+      color: var(--c-date);
+      font-variant-numeric: tabular-nums;
+      font-weight: 650;
+      width: 7.2rem;
+    }
+
+    .postreg-table td.kind {
+      white-space: nowrap;
+      width: 4.8rem;
+    }
+
+    .postreg-table td.school {
+      white-space: nowrap;
+      width: 5.5rem;
+    }
+
+    .postreg-table a { text-decoration: none; }
+
+    .postreg-kind {
+      display: inline-block;
+      padding: 0.08rem 0.38rem;
+      border-radius: 2px;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+    }
+
+    .postreg-kind-announce { color: var(--c-docs); background: var(--c-docs-bg); }
+    .postreg-kind-exam { color: var(--c-exam); background: var(--c-exam-bg); }
+    .postreg-kind-result { color: var(--c-weight); background: var(--c-weight-bg); }
+    .postreg-kind-report { color: var(--c-quota); background: var(--c-quota-bg); }
+    .postreg-kind-warn { color: var(--c-warn); background: var(--c-warn-bg); }
+    .postreg-kind-upload { color: var(--c-overlap); background: var(--c-overlap-bg); }
+
+    .postreg-prog {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .postreg-row {
+      display: grid;
+      grid-template-columns: 4.8rem minmax(0, 1.35fr) 5.2rem minmax(6rem, 0.85fr) minmax(0, 1.4fr);
+      gap: 0.35rem 0.55rem;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid #e2d6c2;
+      background: rgba(255, 252, 247, 0.92);
+      font-size: 0.82rem;
+    }
+
+    .postreg-row .lab {
+      display: block;
+      color: #8a7352;
+      font-size: 0.68rem;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.1rem;
+    }
+
+    .postreg-row .val { color: var(--ink); line-height: 1.45; }
+
+    .postreg-row .val a { text-decoration: none; }
+
+    .postreg-clash {
+      margin: 0.75rem 0 0;
+      padding: 0.55rem 0.7rem;
+      border: 1px solid var(--c-clash);
+      background: var(--c-clash-bg);
+      color: #5c1834;
+      font-size: 0.84rem;
+    }
+
+    .postreg-clash strong { color: var(--c-clash); }
+
+    @media (max-width: 900px) {
+      .postreg-row {
+        grid-template-columns: 1fr 1fr;
+      }
+      .postreg-row > :nth-child(2),
+      .postreg-row > :nth-child(5) {
+        grid-column: 1 / -1;
+      }
+    }
+
     .uni {
       margin: 0 0 1rem;
       background: var(--paper);
@@ -1449,6 +1637,7 @@
         <button type="button" class="cal-drawer-toggle" id="cal-drawer-toggle" aria-expanded="false" aria-controls="side-cal">行事曆</button>
       </div>
       <nav class="toc" aria-label="學校目錄">
+        <a href="#postreg"><span class="toc-name">後續戰情</span></a>
         <a href="#ntnu" data-school="ntnu"><span class="toc-name">1. 臺灣師大</span><span class="toc-badge" hidden></span></a>
         <a href="#nchu" data-school="nchu"><span class="toc-name">2. 中興大學</span><span class="toc-badge" hidden></span></a>
         <a href="#nthu" data-school="nthu"><span class="toc-name">3. 清華大學</span><span class="toc-badge" hidden></span></a>
@@ -1479,6 +1668,304 @@
 
     <div class="main">
 <div class="panel-detail" id="school-panel">
+    <!-- 報名後戰情（獨立區塊；日期皆對照下方各校卡片） -->
+    <section class="postreg" id="postreg" aria-label="報名後後續時程">
+      <div class="postreg-head">
+        <h2>報名後｜後續戰情</h2>
+        <span class="postreg-chip">POST // REG</span>
+        <p class="sub">報名已完成後專用：只列公告／面試／口試／放榜／報到。日期以本頁各校卡片為準，有異動以系所最新公告為準。</p>
+      </div>
+      <div class="postreg-body">
+        <p class="postreg-note">排序：先時間軸（全體先後），再各系所一覽（統一欄位）。同日項目請先看最下方「撞期提醒」。</p>
+
+        <h3>一、時間軸（先後順序）</h3>
+        <div class="postreg-table-wrap">
+          <table class="postreg-table" aria-label="報名後時間軸">
+            <thead>
+              <tr>
+                <th>日期</th>
+                <th>類型</th>
+                <th>學校</th>
+                <th>系所／事項</th>
+                <th>注意</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="date">12/15 17:00</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-upload">上傳</span></td>
+                <td class="school"><a href="#nycu">陽明交大</a></td>
+                <td>智能系統所甲組（851）書審上傳截止</td>
+                <td>含考生學習資料表（產創系統）與自傳等必繳檔</td>
+              </tr>
+              <tr>
+                <td class="date">12/30 前</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-announce">公告</span></td>
+                <td class="school"><a href="#ncku">成大</a></td>
+                <td>製資所丙組：初試通過名單</td>
+                <td>系網公告；通過始通知面試</td>
+              </tr>
+              <tr>
+                <td class="date">1/14（四）下午</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">面試</span></td>
+                <td class="school"><a href="#ncku">成大</a></td>
+                <td>製資所丙組（713）面試</td>
+                <td>附件三；報到採線上</td>
+              </tr>
+              <tr>
+                <td class="date">1/15（五）</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">面試</span></td>
+                <td class="school"><a href="#ncku">成大</a></td>
+                <td>人工智慧科技碩士學位學程（070）面試</td>
+                <td>特優可免面試逕取（至多 2/3）</td>
+              </tr>
+              <tr>
+                <td class="date">1/20 起</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-announce">公告</span></td>
+                <td class="school"><a href="#ntut">北科大</a></td>
+                <td>資財／AI／資安：查面試公告</td>
+                <td>面試日：AI 2/17、資財 2/18、資安 2/19</td>
+              </tr>
+              <tr>
+                <td class="date">1/27（三）</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">考試</span></td>
+                <td class="school"><a href="#nthu">清大</a></td>
+                <td>工工丙（0521）：資料審查＋面試＋英文</td>
+                <td>面試規定於考試前一週系網公告；英文門檻須全組到考前 75%（含）</td>
+              </tr>
+              <tr>
+                <td class="date">1/30–1/31</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">筆試</span></td>
+                <td class="school"><a href="#nycu">台聯大</a></td>
+                <td>校級筆試</td>
+                <td>智能系統甲組為書面審查 100%，本身無筆試／口試；僅在另有台聯大筆試志願時才需應考</td>
+              </tr>
+              <tr>
+                <td class="date">2/12（五）</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">口試</span></td>
+                <td class="school"><a href="#ccu">中正</a></td>
+                <td>金融科技碩士學位學程（5910）預計口試</td>
+                <td>書審＋口試各 50%；日期以系所通知為準</td>
+              </tr>
+              <tr>
+                <td class="date">2/15 11:00</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-announce">公告</span></td>
+                <td class="school"><a href="#ntust">台科大</a></td>
+                <td>口試時段／規定公告</td>
+                <td>資安班、智造所、AI 跨域所共用口試窗 2/19–2/21</td>
+              </tr>
+              <tr>
+                <td class="date">2/17</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">面試</span></td>
+                <td class="school"><a href="#ntut">北科大</a></td>
+                <td>人工智慧科技碩士學位學程（7100）面試</td>
+                <td>限中華民國國籍；1/20 起查公告</td>
+              </tr>
+              <tr>
+                <td class="date">2/18（四）</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">面試</span></td>
+                <td class="school"><a href="#ntut">北科大</a></td>
+                <td>資訊與財金管理系（4300）面試</td>
+                <td>自傳限 1000 字內；依審查擇優面試</td>
+              </tr>
+              <tr>
+                <td class="date">2/19</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">面試</span></td>
+                <td class="school"><a href="#ntut">北科大</a></td>
+                <td>資訊安全碩士學位學程（7200）面試</td>
+                <td>與台科口試窗首日重疊，見撞期提醒</td>
+              </tr>
+              <tr>
+                <td class="date">2/19–2/21</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">口試</span></td>
+                <td class="school"><a href="#ntust">台科大</a></td>
+                <td>資安班（2630）／智造（5100）／AI 跨域（5200）口試窗</td>
+                <td>系所自訂時段；特優可逕取（至多名額 50%）；智造／AI 需推薦信 ≥1</td>
+              </tr>
+              <tr>
+                <td class="date">2/25 17:00 後</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-announce">公告</span></td>
+                <td class="school"><a href="#ntnu">師大</a></td>
+                <td>口試詳細時間／地點公告</td>
+                <td>公告於本院網頁</td>
+              </tr>
+              <tr>
+                <td class="date">2/27–2/28</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">口試</span></td>
+                <td class="school"><a href="#ntnu">師大</a></td>
+                <td>AI 跨域應用研究所口試</td>
+                <td>通過初試者始得複試；口試不另收費</td>
+              </tr>
+              <tr>
+                <td class="date">3/3 10:00</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-announce">公告</span></td>
+                <td class="school"><a href="#nchu">中興</a></td>
+                <td>資料科學與資訊計算研究所面試名單</td>
+                <td>所網公告</td>
+              </tr>
+              <tr>
+                <td class="date">3/5</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-result">放榜</span></td>
+                <td class="school"><a href="#nycu">陽明交大</a></td>
+                <td>智能系統甲組：第一梯次放榜；IMF 資科：初試名單</td>
+                <td>智能系統無口試；IMF 通過初試才口試</td>
+              </tr>
+              <tr>
+                <td class="date">3/11（四）</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">面試</span></td>
+                <td class="school"><a href="#nchu">中興</a></td>
+                <td>資料科學與資訊計算研究所（745）面試</td>
+                <td>依審查擇優面試</td>
+              </tr>
+              <tr>
+                <td class="date">3/16</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-report">報到</span></td>
+                <td class="school"><a href="#nycu">陽明交大</a></td>
+                <td>智能系統甲組正取報到</td>
+                <td>新竹光復校區電資大樓 101；入學後不得轉系所</td>
+              </tr>
+              <tr>
+                <td class="date">3/19（五）</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-exam">口試</span></td>
+                <td class="school"><a href="#nycu">陽明交大</a></td>
+                <td>IMF 財務金融碩士班丙組（資料科學 260）口試</td>
+                <td>審查權重 1＋口試權重 1.3</td>
+              </tr>
+              <tr>
+                <td class="date">3/22</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-result">放榜</span></td>
+                <td class="school"><a href="#nchu">中興</a></td>
+                <td>第 2 梯次放榜／登記入學意願</td>
+                <td>一般生 10／在職 1</td>
+              </tr>
+              <tr>
+                <td class="date">3/31</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-result">放榜</span></td>
+                <td class="school"><a href="#nycu">陽明交大</a></td>
+                <td>IMF 資科正式放榜（第二梯次）</td>
+                <td>其後報到 4/20</td>
+              </tr>
+              <tr>
+                <td class="date">4/20</td>
+                <td class="kind"><span class="postreg-kind postreg-kind-report">報到</span></td>
+                <td class="school"><a href="#nycu">陽明交大</a></td>
+                <td>IMF 資科報到</td>
+                <td>以系所／校方通知為準</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>二、各系所一覽（統一格式）</h3>
+        <div class="postreg-prog">
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ntnu">師大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">AI 跨域應用研究所</span></div>
+            <div><span class="lab">考試</span><span class="val">審查 → 口試</span></div>
+            <div><span class="lab">下一關</span><span class="val">2/25 公告 → 2/27–2/28 口試</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦函至多 2；缺額得與綠能所流用</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#nchu">中興</a></span></div>
+            <div><span class="lab">系所</span><span class="val">資料科學與資訊計算研究所（745）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查 → 面試</span></div>
+            <div><span class="lab">下一關</span><span class="val">3/3 名單 → 3/11 面試 → 3/22 放榜</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦函 1 封（授課教師）；放榜／意願皆第 2 梯次</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#nthu">清大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">工工丙｜人因工程與設計（0521）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查＋面試＋英文</span></div>
+            <div><span class="lab">下一關</span><span class="val">考前一週看規定 → 1/27 考試日</span></div>
+            <div><span class="lab">注意</span><span class="val">英文不計分但有門檻；不需推薦函</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ccu">中正</a></span></div>
+            <div><span class="lab">系所</span><span class="val">金融科技碩士學位學程（5910）</span></div>
+            <div><span class="lab">考試</span><span class="val">書審 → 口試</span></div>
+            <div><span class="lab">下一關</span><span class="val">預計 2/12 口試</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦不需；日期以系所通知為準</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ntust">台科大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">資訊安全科技與管理碩士班（2630）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查＋口試</span></div>
+            <div><span class="lab">下一關</span><span class="val">2/15 公告 → 2/19–2/21 口試</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦選繳；特優可逕取；口試約取其餘名額 4 倍</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ntust">台科大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">智慧製造科技研究所（5100）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查＋口試</span></div>
+            <div><span class="lab">下一關</span><span class="val">2/15 公告 → 2/19–2/21 口試</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦信至少 1；入學後不得轉至其他學院系所</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ntust">台科大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">人工智慧跨域科技研究所（5200）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查＋口試</span></div>
+            <div><span class="lab">下一關</span><span class="val">2/15 公告 → 2/19–2/21 口試</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦信至少 1；不得轉系所；指導教授須本所專任</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ncku">成大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">製資所丙組資訊應用（713）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查 → 面試</span></div>
+            <div><span class="lab">下一關</span><span class="val">12/30 前名單 → 1/14 下午面試</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦 1–2 封；僅限報考一組</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ncku">成大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">人工智慧科技碩士學位學程（070）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查 → 面試</span></div>
+            <div><span class="lab">下一關</span><span class="val">1/15 面試</span></div>
+            <div><span class="lab">注意</span><span class="val">推薦 2 封；未修計組／資料結構／線代須補修</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ntut">北科大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">資訊與財金管理系（4300）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查 → 面試</span></div>
+            <div><span class="lab">下一關</span><span class="val">1/20 起查公告 → 2/18 面試</span></div>
+            <div><span class="lab">注意</span><span class="val">自傳限 1000 字；不需推薦</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ntut">北科大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">人工智慧科技碩士學位學程（7100）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查 → 面試</span></div>
+            <div><span class="lab">下一關</span><span class="val">1/20 起查公告 → 2/17 面試</span></div>
+            <div><span class="lab">注意</span><span class="val">限中華民國國籍；不需推薦</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#ntut">北科大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">資訊安全碩士學位學程（7200）</span></div>
+            <div><span class="lab">考試</span><span class="val">審查 → 面試</span></div>
+            <div><span class="lab">下一關</span><span class="val">1/20 起查公告 → 2/19 面試</span></div>
+            <div><span class="lab">注意</span><span class="val">限中華民國國籍；不需推薦</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#nycu">陽明交大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">IMF 丙組資料科學（260）</span></div>
+            <div><span class="lab">考試</span><span class="val">書審 → 口試</span></div>
+            <div><span class="lab">下一關</span><span class="val">3/5 初試名單 → 3/19 口試 → 3/31 放榜 → 4/20 報到</span></div>
+            <div><span class="lab">注意</span><span class="val">不需推薦；放榜第二梯次</span></div>
+          </div>
+          <div class="postreg-row">
+            <div><span class="lab">學校</span><span class="val"><a href="#nycu">陽明交大</a></span></div>
+            <div><span class="lab">系所</span><span class="val">智能系統研究所甲組（851）</span></div>
+            <div><span class="lab">考試</span><span class="val">書面審查 100%</span></div>
+            <div><span class="lab">下一關</span><span class="val">12/15 書審截止 → 3/5 放榜 → 3/16 報到</span></div>
+            <div><span class="lab">注意</span><span class="val">無筆試無口試；入學後不得轉系所；自傳 1500 字內</span></div>
+          </div>
+        </div>
+
+        <p class="postreg-clash">
+          <strong>撞期提醒：</strong>
+          2/19 北科資安面試與台科口試窗首日重疊——若兩校都進複試，需等 2/15 台科公告與 1/20 起北科公告後立刻排程，避免同日衝突。
+          其餘本頁系所面試／口試日期目前無同日重疊。
+        </p>
+      </div>
+    </section>
+
     <!-- 1. 師大（報名最早） -->
     <section class="uni" id="ntnu">
       <div class="uni-head">
